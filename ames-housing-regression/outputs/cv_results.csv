@@ -1,0 +1,6 @@
+model,rmse_log_price,mean_abs_error_usd,median_abs_pct_error,r2_log_price
+Median price for every house (baseline),0.3966,54869.4983,24.5592,-0.0032
+Living area only (baseline),0.2703,37159.2488,15.477,0.5341
+"Original features, collinearity fixed",0.1213,14854.0758,6.2956,0.9061
+Plus sale condition (final model),0.1196,14675.6139,6.2705,0.9087
+"Ridge regression, all features (comparison)",0.119,14478.7169,5.9174,0.9096

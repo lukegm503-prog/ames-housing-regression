@@ -1,0 +1,10 @@
+{
+  "houses": 1456,
+  "removed_over_4000_sqft": 4,
+  "features_offered": 86,
+  "features_kept": 68,
+  "in_sample_r2_log_price": 0.9224,
+  "price_change_for_10pct_more_living_area": 3.49,
+  "max_vif_numeric": 7.33,
+  "max_vif_any": 16.74
+}
