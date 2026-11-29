@@ -82,4 +82,4 @@ outputs/        cross-validation results, predictions, coefficients, charts
 
 ---
 
-Luke Morris | Business Analytics & Marketing, Trinity University
+Luke Morris | Business Analytics, Trinity University
